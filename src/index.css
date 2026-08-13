@@ -1,0 +1,227 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero-section {
+  background: linear-gradient(
+    135deg,
+    #0f172a,
+    #1e3a8a,
+    #2563eb
+  );
+}
+
+
+.hero-section h1 {
+  margin-bottom: 5px;
+}
+
+.hero-content {
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+
+.hero-text {
+  max-width: 700px;
+}
+
+/* =========================
+   STUDENTS SECTION
+========================= */
+
+.students-section {
+  background: linear-gradient(
+    180deg,
+    #f8fafc,
+    #eef4ff
+  );
+  
+  
+}
+
+
+/* =========================
+   PROFILE CARD
+========================= */
+
+.profile-card {
+  overflow: hidden;
+  border-radius: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15) !important;
+}
+
+
+.profile-card h3 {
+  margin-bottom: 2px !important;
+}
+
+.profile-card p {
+  margin-bottom: 8px;
+}
+
+/* =========================
+   PROFILE IMAGE
+========================= */
+
+.profile-image-wrapper {
+  padding: 15px 15px 5px;
+  text-align: center;
+}
+
+.profile-image {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #e0e7ff;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.profile-card .btn {
+  transition: all 0.3s ease;
+}
+
+.profile-card .btn:hover {
+  transform: translateY(-2px);
+}
+
+
+.student-profile-page {
+  min-height: calc(100vh - 120px);
+  background: linear-gradient(
+    135deg,
+    #eef4ff,
+    #f8fafc
+  );
+}
+
+.profile-detail-card {
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 40px;
+  background: white;
+  border-radius: 25px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+.profile-detail-image {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #e0e7ff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+
+
+
+.students-header {
+  background: linear-gradient(
+    135deg,
+    #0f172a,
+    #1e3a8a,
+    #2563eb
+  );
+}
+
+.students-page {
+  min-height: calc(100vh - 120px);
+  background: linear-gradient(
+    180deg,
+    #f8fafc,
+    #eef4ff
+  );
+}
+
+
+
+
+
+/* =========================
+   STUDENT PROFILE
+========================= */
+
+.student-profile-page {
+  min-height: calc(100vh - 120px);
+  background: linear-gradient(
+    135deg,
+    #eef4ff,
+    #f8fafc
+  );
+}
+
+.profile-detail-card {
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 35px;
+  background: white;
+  border-radius: 25px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+.profile-detail-image {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #e0e7ff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.award-box {
+  padding: 20px;
+  background: #f8fafc;
+  border-radius: 18px;
+  border: 1px solid #e0e7ff;
+}
+
+
+
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 576px) {
+  .hero-section h1 {
+    font-size: 2.3rem;
+  }
+
+  .profile-image {
+    width: 130px;
+    height: 130px;
+  }
+
+
+   .profile-detail-card {
+    padding: 25px 18px;
+  }
+
+  .profile-detail-image {
+    width: 140px;
+    height: 140px;
+  }
+}
