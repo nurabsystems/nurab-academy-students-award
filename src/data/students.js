@@ -20,7 +20,7 @@ const students = [
     name: "Mary Johnson",
     age: 20,
     track: "UI / UX Design ",
-    award: "Best UI/UX Design Student",
+    award: "Best UI / UX Design Student",
     picture: "/nurab-academy-students-award/images/mary-johnson.jpg",
   },
 ];
